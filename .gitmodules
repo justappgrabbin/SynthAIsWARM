@@ -1,0 +1,19 @@
+[submodule "donors/generative-address"]
+	path = donors/generative-address
+	url = https://github.com/justappgrabbin/Generative-address-system.git
+
+[submodule "donors/language-contact"]
+	path = donors/language-contact
+	url = https://github.com/justappgrabbin/language-contact-model.git
+
+[submodule "donors/model-maker"]
+	path = donors/model-maker
+	url = https://github.com/justappgrabbin/Stellarproximology-lab.git
+
+[submodule "donors/auto-assembler"]
+	path = donors/auto-assembler
+	url = https://github.com/justappgrabbin/Autoassembler.git
+
+[submodule "donors/klein-agent"]
+	path = donors/klein-agent
+	url = https://github.com/justappgrabbin/klein-agent.git

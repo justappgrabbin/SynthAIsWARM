@@ -1,0 +1,83 @@
+{
+  "schema": "synthia.experimental-lab.donors.v1",
+  "baseCommit": "4e9a9637d6bd5a2de9f04556b13882a0017f1832",
+  "architecture": "Original Architecture & Research Archive with single individualized LLM amendment; four corner functions remain, Space emergent.",
+  "status": "Donor source locations and pinned revisions inspected; not integrated or independently runtime-tested in lab.",
+  "donors": [
+    {
+      "path": "donors/generative-address",
+      "repository": "Generative-address-system",
+      "commit": "ce1704d5d53d5729b499463f7eeaf5dcd5091550",
+      "entrypoints": [
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/authorities/execution-spine/src/canonical-address.mjs",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/src/swarm-morph-runtime.mjs",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/src/core/strict-address.mjs",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/Neural-Network-Builder.zip",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/klein-neural-symbolic/README.md",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/docs/SWARM-STATE-SPACE-INTEGRATION.md",
+        "Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/package.json"
+      ],
+      "scope": "Canonical addressing, execution spine, native automata and swarm bridge; original Neural Network Builder ZIP. The neural.build and foundry.build capabilities need real callable adapters; image ModelMaker is not the language-model trainer.",
+      "url": "https://github.com/justappgrabbin/Generative-address-system.git"
+    },
+    {
+      "path": "donors/language-contact",
+      "repository": "language-contact-model",
+      "commit": "c719c17bfe6eac70ba191aac7ad63d89dbb6bc7a",
+      "entrypoints": [
+        "README.md",
+        "vendor/synthai-generative/vendor/ato-core/src/boolean-ato.mjs",
+        "vendor/synthai-generative/vendor/integrated-tool-factory/src/integrated-tool-factory.mjs",
+        "vendor/synthai-generative/vendor/integrated-tool-factory/src/ato-native-bridge.mjs",
+        "neural/klein_lm.py",
+        "neural/train.py",
+        "neural/tool_training.py"
+      ],
+      "scope": "Existing integrated Tool Factory and ATO Boolean engine; Klein contact language network, tool supervision, ordered context. Diagnostic checkpoint only, not proven conversational LLM.",
+      "url": "https://github.com/justappgrabbin/language-contact-model.git"
+    },
+    {
+      "path": "donors/model-maker",
+      "repository": "Stellarproximology-lab",
+      "commit": "dd31be007da9829df74460a82331aecf8634a1df",
+      "entrypoints": [
+        "Modelmaker-repair/app.py"
+      ],
+      "scope": "Real causal GPT-2 tokenizer/model construction, training and safetensors export. Not already wired to individual constitution; Python/PyTorch adapter and training resources required.",
+      "url": "https://github.com/justappgrabbin/Stellarproximology-lab.git"
+    },
+    {
+      "path": "donors/auto-assembler",
+      "repository": "Autoassembler",
+      "commit": "cf89eb6f7697efcc9c4bdcd419bd6fbaaa738aa9",
+      "entrypoints": [
+        "server/generativeAuthorities/PROVENANCE.json",
+        "server/generativeAuthorities/index.ts",
+        "server/generativeSystemsEngine.ts",
+        "server/generativeSystems.test.mjs"
+      ],
+      "scope": "Recent generative-address/federated mesh implementation with vendored canonical authority. Use the existing adapter where compatible; not a second address authority.",
+      "url": "https://github.com/justappgrabbin/Autoassembler.git"
+    },
+    {
+      "path": "donors/klein-agent",
+      "repository": "klein-agent",
+      "commit": "78ea0e28c70d7a5d4c288279025a493ceccbde5d",
+      "entrypoints": [
+        "README.md",
+        "skills/astrology/README.md",
+        "skills/astrology/docs/birth_to_chart_design.md",
+        "klein_tools_fixed/klein_autoling.py",
+        "klein_tools_fixed/klein_diseminer.py"
+      ],
+      "scope": "Existing Klein runtime/skill integration and astronomical chart donor. Confirm exact chart systems and time handling before using; not proof of a complete Human Design calculation.",
+      "url": "https://github.com/justappgrabbin/klein-agent.git"
+    }
+  ],
+  "unresolved": [
+    "Actual callable Neural Network Builder interface and relational training integration",
+    "Complete original Bantu relational morphology implementation and exact standalone Foundry entrypoint not yet verified",
+    "Chart engine exact Fagan-Allen/Draconic conventions, 88 degree design calculation and dimensional assignment must be validated; do not use invented defaults",
+    "Full model personalization, persistence, reload and task-quality evaluation not demonstrated"
+  ]
+}
