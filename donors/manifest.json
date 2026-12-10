@@ -1,0 +1,136 @@
+{
+  "schema": "synthia-donor-handoff-v1",
+  "archives": [
+    {
+      "name": "SWARM-OS-source-locked-relational-state-space-pass-05.zip",
+      "git_blob_sha1": "4fe1650aac081e0d5605b5aef896c91e43cf5ed8",
+      "parts": 0,
+      "role": "recursive I Ching / positioned relational state space",
+      "source": "https://drive.google.com/file/d/1dSi2UxxuveG76JESiNkamyReg5ygVziT/view"
+    },
+    {
+      "name": "Synthia-Consciousness-Swarm-CONTINUITY-v0.1.1.zip",
+      "git_blob_sha1": "3c2b01b5fd3ffe0d630ff3f63d302072e6db79a6",
+      "parts": 0,
+      "role": "continuity swarm and causal graph",
+      "source": "https://drive.google.com/file/d/1knYNbLajT0Nla9pqaNRzqWEX2NQDAwLY/view"
+    },
+    {
+      "name": "dual_swarm.zip",
+      "git_blob_sha1": "f7e20972cf5c5914073dd749c94aef2d4fd7a5ad",
+      "parts": 0,
+      "role": "dual swarm, capability primitives, semantic SpaceTime, formation",
+      "source": "https://drive.google.com/file/d/1hSdpCTgJQsax--NlWlrdARJmAfUHxL7X/view"
+    },
+    {
+      "name": "swarm_bantu.zip",
+      "git_blob_sha1": "9683d80fa6753eed9042cbc0d2b8ae1a8a877392",
+      "parts": 0,
+      "role": "Bantu morphology donor; standalone tests have missing dependencies",
+      "source": "https://drive.google.com/file/d/1Drwt15ENBWb6k88lHnhnFLsr5f7fJiGy/view"
+    },
+    {
+      "name": "swarm_full.zip",
+      "git_blob_sha1": "c552d61eb89450682aea46a1891e5bf6008304ff",
+      "parts": 0,
+      "role": "full swarm checkpoint",
+      "source": "https://drive.google.com/file/d/1M2pY87xz3qJrEKpHlVR4lPak03-lyGal/view"
+    },
+    {
+      "name": "synthia-neural-primitive-dec8.zip",
+      "git_blob_sha1": "8b61a729193eb6bbd4e59ac2a4cbc8fd4244368d",
+      "parts": 0,
+      "role": "December 8 relational learning, neural primitives, recursive composition",
+      "source": "https://drive.google.com/file/d/11ZZWpQr8Vj-504ggh5PJlctANU8_3Lr1/view"
+    },
+    {
+      "name": "synthia_lean_v64.zip",
+      "git_blob_sha1": "e44bd67bee27580ff1b0a9412c881c9fb7008e58",
+      "parts": 4,
+      "role": "exact owner-named V64 Lean baseline; lean/synthia",
+      "source": "https://drive.google.com/file/d/16CuPM3U_yu4JsvzDOrFDudJcNlHN7Yqk/view"
+    },
+    {
+      "name": "synthia_lean_v64 (5).zip",
+      "git_blob_sha1": "8bccfb69af5994148e32845cb9d00753a99831ae",
+      "parts": 5,
+      "role": "later named Lean variant; includes transition, knowing, vectors, scenes, kin_physics",
+      "source": "https://drive.google.com/file/d/1X4OghlXpvWgCIS0FxszWFtL7djm0FAHu/view"
+    },
+    {
+      "name": "synthia_v64_unified.zip",
+      "git_blob_sha1": "3be82ab615b57b6fc2e987d66c60aaf882430327",
+      "parts": 6,
+      "role": "unified V64 with preserved revisions, dual swarm and state-space source",
+      "source": "https://drive.google.com/file/d/18jSewhR4khl8b_4FipaasxFsi3Rv89s3/view"
+    },
+    {
+      "name": "Neural-Network-Builder.zip",
+      "git_blob_sha1": "de877e8597c2653345067ecec320d29df96c595f",
+      "parts": 11,
+      "role": "original Neural Network Builder; callable interface still needs verification",
+      "source": "https://github.com/justappgrabbin/Generative-address-system/blob/ce1704d5d53d5729b499463f7eeaf5dcd5091550/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/Neural-Network-Builder.zip"
+    },
+    {
+      "name": "Primitive-Neural-Network-Foundry.zip",
+      "git_blob_sha1": "4bb3e1c48d234adf2a5c1f544796ff2f82688c0a",
+      "parts": 0,
+      "role": "original primitive neural network Foundry archive",
+      "source": "https://github.com/justappgrabbin/Generative-address-system/blob/ce1704d5d53d5729b499463f7eeaf5dcd5091550/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/Primitive-Neural-Network-Foundry.zip"
+    }
+  ],
+  "upstream": [
+    {
+      "name": "Generative-address-system",
+      "repository": "https://github.com/justappgrabbin/Generative-address-system.git",
+      "commit": "ce1704d5d53d5729b499463f7eeaf5dcd5091550",
+      "role": "full current state-space, morphology, strict address, swarm bridge, source-backed Klein and authority dependencies"
+    },
+    {
+      "name": "Autoassembler",
+      "repository": "https://github.com/justappgrabbin/Autoassembler.git",
+      "commit": "cf89eb6f7697efcc9c4bdcd419bd6fbaaa738aa9",
+      "role": "existing Auto Assembler and executable runner; inspect for compatibility with ATO Foundry, not a replacement"
+    },
+    {
+      "name": "language-contact-model",
+      "repository": "https://github.com/justappgrabbin/language-contact-model.git",
+      "commit": "c719c17bfe6eac70ba191aac7ad63d89dbb6bc7a",
+      "role": "real diagnostic model and existing Klein/ordered-context/learning pathways; not fully trained LLM"
+    },
+    {
+      "name": "Synthai2",
+      "repository": "https://github.com/justappgrabbin/Synthai2.git",
+      "commit": "3ffd7cb0d7d0e4fc1ef9573a217457fd6baf72f8",
+      "role": "existing ephemeris source; verify correct chart methods rather than approximate or invent"
+    }
+  ],
+  "base_lab_commit": "4e9a9637d6bd5a2de9f04556b13882a0017f1832",
+  "copied_source": [
+    {
+      "path": "source/Modelmaker-repair",
+      "origin": "https://github.com/justappgrabbin/Stellarproximology-lab/tree/dd31be007da9829df74460a82331aecf8634a1df/Modelmaker-repair",
+      "note": "Original Python GPT2 training source; not a ready pretrained model."
+    },
+    {
+      "path": "source/generative",
+      "origin": "https://github.com/justappgrabbin/Generative-address-system/tree/ce1704d5d53d5729b499463f7eeaf5dcd5091550/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE",
+      "note": "Exact ATO/Tool Factory entrypoint copies; complete dependency tree is in pinned upstream."
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "hexagram-mesh-automata.zip",
+      "status": "Owner-supplied archive inspected locally; not yet copied to this branch.",
+      "sha256": "a3b26481bcc04f8771f8979d8faf8bfb96afd64cd1a897246d2670c519e99134"
+    },
+    {
+      "name": "Full current Generative-address-system source",
+      "status": "Pinned upstream; original 68 MB archived binary could not be fetched through connector due to response limit. Use --upstream to checkout actual source."
+    },
+    {
+      "name": "Pretrained language-model weights",
+      "status": "Not chosen, fetched or trained in this handoff."
+    }
+  ]
+}
