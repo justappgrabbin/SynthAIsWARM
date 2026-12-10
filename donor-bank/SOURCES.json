@@ -1,0 +1,83 @@
+{
+  "schema": "synthia.donor-bank.v1",
+  "sources": [
+    {
+      "alias": "simlish",
+      "repository": "https://github.com/justappgrabbin/Simlish",
+      "revision": "239fbbd28194aa72b9f0db5800d685d492468d64",
+      "checkout": "upstream/simlish"
+    },
+    {
+      "alias": "model-maker",
+      "repository": "https://github.com/justappgrabbin/Stellarproximology-lab",
+      "revision": "dd31be007da9829df74460a82331aecf8634a1df",
+      "checkout": "upstream/model-maker"
+    },
+    {
+      "alias": "generative-state-space",
+      "repository": "https://github.com/justappgrabbin/Generative-address-system",
+      "revision": "ce1704d5d53d5729b499463f7eeaf5dcd5091550",
+      "checkout": "upstream/generative-state-space"
+    },
+    {
+      "alias": "lean-v64",
+      "repository": "https://github.com/justappgrabbin/Generative-reality",
+      "revision": "f7292172dee20a94c82850ae72955c1b5f2ea298",
+      "checkout": "upstream/lean-v64"
+    },
+    {
+      "alias": "semantic-state-space",
+      "repository": "https://github.com/justappgrabbin/Semantic-state-space",
+      "revision": "7afb98f1cefb87177dce31768059a3f784fa4395",
+      "checkout": "upstream/semantic-state-space"
+    },
+    {
+      "alias": "language-contact",
+      "repository": "https://github.com/justappgrabbin/language-contact-model",
+      "revision": "c719c17bfe6eac70ba191aac7ad63d89dbb6bc7a",
+      "checkout": "upstream/language-contact"
+    },
+    {
+      "alias": "auto-assembler",
+      "repository": "https://github.com/justappgrabbin/Autoassembler",
+      "revision": "cf89eb6f7697efcc9c4bdcd419bd6fbaaa738aa9",
+      "checkout": "upstream/auto-assembler"
+    }
+  ],
+  "entrypoints": {
+    "leanV64": "upstream/lean-v64/donors/synthia-lean-v64/synthia_lean_v64 (5).zip",
+    "unifiedSwarm": "upstream/simlish/you-n-i-verse/unified-swarm",
+    "consciousnessSwarm": "upstream/simlish/you-n-i-verse/unified-swarm/vendor/consciousness",
+    "threeTwoOne": "upstream/simlish/you-n-i-verse/unified-swarm/src/three-two-one.mjs",
+    "modelMaker": "upstream/model-maker/Modelmaker-repair",
+    "canonicalStateSpace": "upstream/generative-state-space/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE",
+    "neuralNetMaker": "upstream/generative-state-space/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/Neural-Network-Builder.zip",
+    "primitiveNeuralFoundry": "upstream/generative-state-space/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/generative-address-morphology/vendor/Primitive-Neural-Network-Foundry.zip",
+    "toolFactory": "upstream/generative-state-space/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/authorities/execution-spine/src/pure-synthia/merged/tool-factory.js",
+    "neuralBridge": "upstream/generative-state-space/Synthia-Generative-Address-Morphology-Integrated-v0.2.1-RUNNABLE/extensions/klein-neural-symbolic",
+    "otherSwarm": "upstream/semantic-state-space/src/engine/swarmSim.ts"
+  },
+  "drive": [
+    {
+      "name": "hexagram-mesh-automata.zip",
+      "url": "https://drive.google.com/file/d/1w9x8MFI_DBxZfjxtXkjJb7dKb3PrUONE/view"
+    },
+    {
+      "name": "Synthia-Consciousness-Swarm-CONTINUITY-v0.1.1.zip",
+      "url": "https://drive.google.com/file/d/1knYNbLajT0Nla9pqaNRzqWEX2NQDAwLY/view"
+    },
+    {
+      "name": "SWARM-OS-source-locked-relational-state-space-pass-05.zip",
+      "url": "https://drive.google.com/file/d/1dSi2UxxuveG76JESiNkamyReg5ygVziT/view"
+    },
+    {
+      "name": "Synthia-Dual-Swarm.html",
+      "url": "https://drive.google.com/file/d/1nUUOSFhYN1IXLw4AfSmVcM-uzaikRyGD/view"
+    },
+    {
+      "name": "Cynthia Swarm Lab",
+      "url": "https://drive.google.com/file/d/1te3IuP0tAg_6TqvadxGsGcz26lstB0zb/view"
+    }
+  ],
+  "status": "Pinned upstream sources; integration and end-to-end tests pending. Lean v64 archive contents not independently inspected here."
+}

@@ -1,0 +1,27 @@
+[submodule "donor-bank/upstream/simlish"]
+	path = donor-bank/upstream/simlish
+	url = https://github.com/justappgrabbin/Simlish.git
+
+[submodule "donor-bank/upstream/model-maker"]
+	path = donor-bank/upstream/model-maker
+	url = https://github.com/justappgrabbin/Stellarproximology-lab.git
+
+[submodule "donor-bank/upstream/generative-state-space"]
+	path = donor-bank/upstream/generative-state-space
+	url = https://github.com/justappgrabbin/Generative-address-system.git
+
+[submodule "donor-bank/upstream/lean-v64"]
+	path = donor-bank/upstream/lean-v64
+	url = https://github.com/justappgrabbin/Generative-reality.git
+
+[submodule "donor-bank/upstream/semantic-state-space"]
+	path = donor-bank/upstream/semantic-state-space
+	url = https://github.com/justappgrabbin/Semantic-state-space.git
+
+[submodule "donor-bank/upstream/language-contact"]
+	path = donor-bank/upstream/language-contact
+	url = https://github.com/justappgrabbin/language-contact-model.git
+
+[submodule "donor-bank/upstream/auto-assembler"]
+	path = donor-bank/upstream/auto-assembler
+	url = https://github.com/justappgrabbin/Autoassembler.git
