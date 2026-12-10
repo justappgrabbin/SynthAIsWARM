@@ -1,0 +1,26 @@
+[
+  {
+    "path": "donor-bank/materialized/model-maker/app.py",
+    "sourceSha": "394ab8fbf53ab8fe040984dda761f52e88bd7328"
+  },
+  {
+    "path": "donor-bank/materialized/model-maker/requirements.txt",
+    "sourceSha": "005ac8a9ae73b0e895ea5c34ab3f4a49c5b26fcd"
+  },
+  {
+    "path": "donor-bank/materialized/model-maker/README.md",
+    "sourceSha": "9c6718430110751a4aedf3faa06c515300060663"
+  },
+  {
+    "path": "donor-bank/materialized/model-maker/README_FRONTMATTER.txt",
+    "sourceSha": "4d8acf02e63b991b318b9d75363b152f8fc9f3c6"
+  },
+  {
+    "path": "donor-bank/materialized/model-maker/INSTALL.txt",
+    "sourceSha": "0c95ea08d5df0eee2a713628accf1ab063b91886"
+  },
+  {
+    "path": "donor-bank/materialized/Synthia-Unified-Swarm-v0.1.2-321-binaries.zip",
+    "sourceSha": "69854b022a3b1fe1fa6a334e8b38e3e536beb091"
+  }
+]
